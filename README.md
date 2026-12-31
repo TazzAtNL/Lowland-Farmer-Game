@@ -6,7 +6,7 @@
 
 ## Downloaden
 
-**[Download Lowland Farmer voor Windows](https://github.com/TazzAtNL/Lowland-Farmer-downloads/releases/latest)**
+**[Download Lowland Farmer voor Windows](https://github.com/TazzAtNL/Lowland-Farmer-Game/releases/latest)**
 
 Klik op die pagina onder **Assets** op het bestand dat eindigt op `-installatie.exe`. De andere bestanden heb je niet nodig.
 
